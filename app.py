@@ -14,7 +14,7 @@ st.title("🧠 Slock Intelligence Dashboard")
 # ---------------------------
 st.header("🌍 Global News")
 
-API_KEY = "4d64e1be11594145937686323ea19623"
+API_KEY = st.secrets["news_api"]
 
 news_list = []
 
